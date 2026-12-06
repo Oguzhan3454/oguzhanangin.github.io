@@ -1,31 +1,50 @@
-Solid State by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+# ⚙️ Engineering Log & Propulsion Lab
 
+> *Documenting the journey from fundamental thermodynamics and fluid mechanics to real-world propulsion hardware and unmanned aircraft.*
 
-After a somewhat extended break from HTML5 UP (to work on a secret-ish new project --
-more on that later!) I'm back with a brand new design: Solid State, a slick new multi-
-pager that combines some of the ideas I've played with over at Pixelarity with an "angular"
-sort of look. Hope you dig it :)
+[![Live Portfolio](https://img.shields.io/badge/Live_Site-GitHub_Pages-0ea5e9?style=for-the-badge)](https://oguzhanangin.github.io)
+[![Status](https://img.shields.io/badge/Log-Continuously_Updated-ff5500?style=for-the-badge)]()
+[![Focus](https://img.shields.io/badge/Domain-Propulsion_%26_Aerospace-1e293b?style=for-the-badge)]()
 
-Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
-you can use for pretty much whatever.
+👋 About This Space
 
-(* = not included)
+Welcome to my public engineering workspace. This repository powers my personal web log on **GitHub Pages**, where I continuously publish everything I build, test, analyze, and learn across mechanical and aerospace engineering.
 
-AJ
-aj@lkn.io | @ajlkn
+Rather than waiting for "finished" products, this archive captures the real engineering process—first-principles derivations, CAD iterations, thermal/fluid trade-offs, bench tests, and system integration.
 
+---
 
-Credits:
+🔬 Current Research & Build Tracks
 
-	Demo Images:
-		Unsplash (unsplash.com)
+* 🔥 Micro-Turbojet Development (5–10 cm Scale):** Exploring Brayton cycle thermodynamics, centrifugal/axial turbomachinery fundamentals, combustion stability, and compact hardware design.
+* ✈️ 3-Meter Fixed-Wing UAV Platform:** Airframe sizing, propulsion-airframe matching, structural integration, and flight-readiness engineering.
+* 📐 First-Principles Engineering Notes:** Breaking down complex propulsion, compressible flow, and heat transfer concepts into intuitive, usable models.
 
-	Icons:
-		Font Awesome (fontawesome.io)
+---
 
-	Other:
-		jQuery (jquery.com)
-		Scrollex (github.com/ajlkn/jquery.scrollex)
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+📂 Log Structure
+
+Everything published on the live site is organized chronologically and by discipline:
+
+* `/builds` — Hardware prototypes, CAD assemblies, and manufacturing notes
+* `/propulsion` — Cycle calculations, thrust/momentum models, and test data
+* `/notes` — Core engineering breakdowns and technical write-ups
+
+---
+
+🌐 Live Archive
+
+Explore all published posts, build logs, and technical notes on the live site:
+
+👉 https://oguzhanangin.github.io
+
+---
+
+## 🛠️ Tools & Stack
+
+* Web & Publishing: GitHub Pages, Markdown, HTML/CSS/JS
+* Engineering & Design: CAD, Thermodynamic & Flow Modeling, Prototyping
+
+---
+
+"Built and maintained continuously as an open record of engineering growth."
