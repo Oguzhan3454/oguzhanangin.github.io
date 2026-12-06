@@ -2,7 +2,7 @@
 
 > *Documenting the journey from fundamental thermodynamics and fluid mechanics to real-world propulsion hardware and unmanned aircraft.*
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Site-GitHub_Pages-0ea5e9?style=for-the-badge)](https://oguzhanangin.github.io)
+[![Live Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-0ea5e9?style=for-the-badge)]([https://oguzhanangin.github.io](https://oguzhanangin.github.io))
 [![Status](https://img.shields.io/badge/Log-Continuously_Updated-ff5500?style=for-the-badge)]()
 [![Focus](https://img.shields.io/badge/Domain-Propulsion_%26_Aerospace-1e293b?style=for-the-badge)]()
 
